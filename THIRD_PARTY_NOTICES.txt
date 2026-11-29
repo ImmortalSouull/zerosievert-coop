@@ -1,0 +1,9 @@
+THIRD-PARTY NOTICES for ZERO Sievert CO-OP
+============================================================
+
+xdelta3 3.1.0 by Joshua MacDonald - https://github.com/jmacd/xdelta-gpl
+GNU General Public License v2. Shipped as the unmodified binary xdelta3.exe; source code at the link above.
+
+ZERO Sievert is (c) CABO Studio / Modern Wolf. The patch only holds the differences this mod makes and is
+applied to the player's own copy of the game; short fragments of the game's code used as anchors belong to
+their owners.
