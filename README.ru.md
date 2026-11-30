@@ -1,4 +1,13 @@
-# ZERO Sievert CO-OP
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="zerosievert-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/zerosievert-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/zerosievert-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-ZERO%20Sievert-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/zerosievert/mods/253"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 [English](README.md) · **Русский** · [Polski](README.pl.md)
 
@@ -9,13 +18,15 @@ Steam или по IP, общий мир, ранения и поднятие на
 > (CABO Studio / Modern Wolf). Файлы игры здесь не хранятся и не распространяются: релиз содержит
 > патч и установщик, которые применяются к вашей собственной копии игры.
 
-**Текущая версия: v2.0.2** — скачать в разделе [Releases](../../releases). Описания всех версий,
+**Текущая версия: v2.1.0** — скачать в разделе [Releases](../../releases). Описания всех версий,
 списки исправлений и известных багов — в [docs/releases](docs/releases).
 
 ## Возможности
 - Кнопка «Кооператив» в главном меню и меню паузы (или F7): игра в Steam (приглашение до 7 друзей) или по IP.
 - Совместные рейды: вдоль поезда хоста зона сбора с отсчётом — кто в зоне, едет вместе; остальные
   присоединяются к идущему рейду позже (поездом или из панели). Раздельных рейдов не бывает.
+- Режим отряда (настройка хоста, F7 → Настройки): поезд хоста везёт всех, кто в бункере, а рейды начинает только
+  хост — одна миссия на всю группу.
 - Одинаковая карта у всех; враги, выстрелы, гранаты, трупы, лут в реальном времени, выброшенные
   предметы, двери, время суток, погода и выбросы синхронизированы. Новый ИИ врагов (игра 1.4) видит, слышит
   и атакует всех игроков.

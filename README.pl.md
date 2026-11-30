@@ -1,4 +1,13 @@
-# ZERO Sievert CO-OP
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="zerosievert-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/zerosievert-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/zerosievert-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-ZERO%20Sievert-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/zerosievert/mods/253"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 [English](README.md) · [Русский](README.ru.md) · **Polski**
 
@@ -11,7 +20,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 >
 > Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.
 
-**Aktualna wersja: v2.0.2** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
+**Aktualna wersja: v2.1.0** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
 (nowości, poprawki, znane błędy) są w [docs/releases](docs/releases).
 
 ## Możliwości
@@ -19,6 +28,8 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
   lub przez IP.
 - Wspólne rajdy: wzdłuż pociągu hosta pojawia się strefa z odliczaniem — kto stoi w strefie, jedzie razem;
   pozostali dołączają do trwającego rajdu później (pociągiem lub z panelu). Nigdy dwa osobne rajdy.
+- Tryb oddziału (opcja hosta, F7 → Ustawienia): pociąg hosta zabiera wszystkich z bunkra, a rajdy zaczyna tylko
+  host — jedna misja dla całej grupy.
 - Ta sama mapa dla wszystkich; wrogowie, strzały, granaty, ciała, łup na żywo, wyrzucone przedmioty, drzwi,
   pora dnia, pogoda i emisje są zsynchronizowane. Nowa SI wrogów (gra 1.4) widzi, słyszy i atakuje każdego
   gracza.

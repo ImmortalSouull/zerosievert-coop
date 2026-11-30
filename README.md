@@ -1,4 +1,13 @@
-# ZERO Sievert CO-OP
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="zerosievert-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/zerosievert-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/zerosievert-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-ZERO%20Sievert-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/zerosievert/mods/253"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
 
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md)
 
@@ -9,13 +18,15 @@ IP, a shared world, getting downed and reviving teammates, extended difficulty s
 > (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and
 > an installer that are applied to your own copy of the game.
 
-**Current version: v2.0.2** — download it from [Releases](../../releases). Notes for every version (what's
+**Current version: v2.1.0** — download it from [Releases](../../releases). Notes for every version (what's
 new, fixes, known bugs) are in [docs/releases](docs/releases).
 
 ## Features
 - A "Co-op" button in the main menu and pause menu (or F7): play via Steam (invite up to 7 friends) or by IP.
 - Joint raids: a gathering zone with a countdown along the host's train — whoever stands in it goes along;
   the others join the running raid later (by train or from the panel). Never two separate raids.
+- Squad mode (host option, F7 → Settings): the host's train takes everyone in the bunker, and only the host starts
+  raids — one mission for the whole group.
 - Identical map for everybody; enemies, shots, grenades, corpses, live loot, dropped items, doors,
   time of day, weather and emissions are synchronized. The new enemy AI (game 1.4) sees, hears and fights
   every player.
