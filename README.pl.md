@@ -20,7 +20,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 >
 > Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.
 
-**Aktualna wersja: v2.1.0** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
+**Aktualna wersja: v2.1.1** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
 (nowości, poprawki, znane błędy) są w [docs/releases](docs/releases).
 
 ## Możliwości

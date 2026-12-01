@@ -2,7 +2,7 @@ An unofficial mod that adds co-op for [b]up to 8 players[/b] to [b]ZERO Sievert[
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with the game's developers (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and an installer that are applied to your own copy of the game.[/color]
 
-[b]Current version: v2.1.0[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v2.1.1[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Features[/color][/b][/size]
 [list]
@@ -47,7 +47,7 @@ Full instructions: [font=Courier New]README.txt[/font] in the release archive.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по дизайну игрока. Он не связан с разработчиками игры (CABO Studio / Modern Wolf). Файлы игры здесь не хранятся и не распространяются: релиз содержит патч и установщик, которые применяются к вашей собственной копии игры.[/color]
 
-[b]Текущая версия: v2.1.0[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v2.1.1[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Возможности[/color][/b][/size]
 [list]
@@ -93,7 +93,7 @@ Nieoficjalny mod, który dodaje do [b]ZERO Sievert[/b] tryb kooperacji dla [b]ma
 
 [color=#9a948e]Mod został zrobiony przy pomocy AI (Claude) według projektu gracza. Nie jest powiązany z twórcami gry (CABO Studio / Modern Wolf). Pliki gry nie są tu przechowywane ani rozpowszechniane: wydanie zawiera łatkę i instalator, które modyfikują Twoją własną kopię gry.  Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.[/color]
 
-[b]Aktualna wersja: v2.1.0[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v2.1.1[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Możliwości[/color][/b][/size]
 [list]
