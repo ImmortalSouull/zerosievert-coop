@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-**English** · [Русский](README.ru.md) · [Polski](README.pl.md)
+**English** · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 An unofficial mod that adds co-op for **up to 8 players** to **ZERO Sievert**: joint raids via Steam or by
 IP, a shared world, getting downed and reviving teammates, extended difficulty settings.
@@ -18,7 +18,7 @@ IP, a shared world, getting downed and reviving teammates, extended difficulty s
 > (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and
 > an installer that are applied to your own copy of the game.
 
-**Current version: v2.1.1** — download it from [Releases](../../releases). Notes for every version (what's
+**Current version: v2.1.2** — download it from [Releases](../../releases). Notes for every version (what's
 new, fixes, known bugs) are in [docs/releases](docs/releases).
 
 ## Features

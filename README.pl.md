@@ -9,7 +9,7 @@
 </p>
 <!-- header:end -->
 
-[English](README.md) · [Русский](README.ru.md) · **Polski**
+[English](README.md) · [Русский](README.ru.md) · **Polski** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 Nieoficjalny mod, który dodaje do **ZERO Sievert** tryb kooperacji dla **maksymalnie 8 graczy**: wspólne rajdy
 przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, rozszerzone ustawienia trudności.
@@ -20,7 +20,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 >
 > Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.
 
-**Aktualna wersja: v2.1.1** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
+**Aktualna wersja: v2.1.2** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
 (nowości, poprawki, znane błędy) są w [docs/releases](docs/releases).
 
 ## Możliwości

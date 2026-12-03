@@ -2,7 +2,7 @@ An unofficial mod that adds co-op for [b]up to 8 players[/b] to [b]ZERO Sievert[
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with the game's developers (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and an installer that are applied to your own copy of the game.[/color]
 
-[b]Current version: v2.1.1[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v2.1.2[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Features[/color][/b][/size]
 [list]
@@ -47,7 +47,7 @@ Full instructions: [font=Courier New]README.txt[/font] in the release archive.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по дизайну игрока. Он не связан с разработчиками игры (CABO Studio / Modern Wolf). Файлы игры здесь не хранятся и не распространяются: релиз содержит патч и установщик, которые применяются к вашей собственной копии игры.[/color]
 
-[b]Текущая версия: v2.1.1[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v2.1.2[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Возможности[/color][/b][/size]
 [list]
@@ -93,7 +93,7 @@ Nieoficjalny mod, który dodaje do [b]ZERO Sievert[/b] tryb kooperacji dla [b]ma
 
 [color=#9a948e]Mod został zrobiony przy pomocy AI (Claude) według projektu gracza. Nie jest powiązany z twórcami gry (CABO Studio / Modern Wolf). Pliki gry nie są tu przechowywane ani rozpowszechniane: wydanie zawiera łatkę i instalator, które modyfikują Twoją własną kopię gry.  Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.[/color]
 
-[b]Aktualna wersja: v2.1.1[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v2.1.2[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Możliwości[/color][/b][/size]
 [list]
@@ -132,6 +132,190 @@ Pełna instrukcja: [font=Courier New]README.txt[/font] w archiwum wydania (sekcj
 
 [size=4][b][color=#c0473a]Licencja[/color][/b][/size]
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+Eine inoffizielle Mod, die [b]ZERO Sievert[/b] einen Koop-Modus für [b]bis zu 8 Spieler[/b] hinzufügt: gemeinsame Raids über Steam oder per IP, eine gemeinsame Welt, Niederschlagen und Wiederbeleben von Mitspielern, erweiterte Schwierigkeitseinstellungen.
+
+[color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu den Entwicklern des Spiels (CABO Studio / Modern Wolf). Hier werden keine Spieldateien gespeichert oder verbreitet: Ein Release enthält einen Patch und einen Installer, die auf deine eigene Kopie des Spiels angewendet werden.[/color]
+
+[b]Aktuelle Version: v2.1.2[/b] — Download unter [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Hinweise zu jeder Version (Neues, Fehlerbehebungen, bekannte Fehler) findest du in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Funktionen[/color][/b][/size]
+[list]
+[*]Ein „Koop“-Knopf im Hauptmenü und im Pausenmenü (oder F7): über Steam spielen (bis zu 7 Freunde einladen) oder per IP.
+[*]Gemeinsame Raids: eine Sammelzone mit Countdown am Zug des Hosts — wer darin steht, fährt mit; die anderen steigen später in den laufenden Raid ein (per Zug oder über das Panel). Nie zwei getrennte Raids.
+[*]Trupp-Modus (Host-Option, F7 → Einstellungen): Der Zug des Hosts nimmt alle im Bunker mit, und nur der Host startet Raids — eine Mission für die ganze Gruppe.
+[*]Dieselbe Karte für alle; Gegner, Schüsse, Granaten, Leichen, Beute, fallengelassene Gegenstände, Türen, Tageszeit, Wetter und Emissionen werden synchronisiert. Die neue Gegner-KI (Spiel 1.4) sieht, hört und bekämpft jeden Spieler.
+[*]Der Bunker als Lobby: Spieler sehen sich gegenseitig in ihren Hubs, und „Besuchen“ zeigt den Bunker eines Freundes (seine Module und Werkbänke), während dein Lager, deine Gegenstände und dein Spielstand deine bleiben.
+[*]Niedergeschlagen statt tot und Wiederbeleben: den Gegenstand per Symbol wählen (keiner / Verband / Medkit), darunter HP und Sekunden.
+[*][X] gibt einem Mitspieler einen Gegenstand, im Raid und im Bunker; Handel zwischen Spielern (U), Ausrüstung eines Mitspielers (I).
+[*]Die Sitzung übersteht den Abgang des Hosts: Ein anderer Spieler übernimmt. Nach einem Absturz zurück in die Sitzung.
+[*]Sprachchat in der Nähe und ein Funkgerät mit Kanälen; Textchat (Enter) und ein Befehlsrad (Z).
+[*]Gruppenpanel, gemeinsame Extraktion mit Raid-Zusammenfassung, Zuschauen nach dem endgültigen Tod, Kriechen und Ziehen eines niedergeschlagenen Mitspielers.
+[*]Gemeinsamer Quest-Fortschritt mit nach Arbeit aufgeteilter Belohnung, Gruppenaufträge beim Barkeeper, Raid-Ereignisse, eine Arena im Bunker, persönliche Beute und Friendly Fire als Einstellungen, Aussehen wird synchronisiert.
+[*]Lobby-Verwaltung (Kick, Freunde / Einladung / öffentlich), Liste offener Spiele und hostender Freunde, Mod-/Dateiprüfung.
+[*]Spielstand-Backups, eigene Koop-Charaktere, Update mit einem Klick, „Logs sammeln“, Streamer-Modus, ein Koop-Tutorial.
+[*]Ping-Markierungen mit der mittleren Maustaste, Mitspieler auf der PDA-Karte.
+[*]EP, Quests und Ruf gehen an den, der den Kill gemacht hat.
+[*]Animationen, Taschenlampen, Laser und Geräusche der Mitspieler sind sicht- und hörbar.
+[*]Wenn der Host extrahiert, übernimmt der nächste Spieler die Welt des Raids; nach einem Verbindungsabbruch verbindet sich die Mod selbst neu.
+[*]Gruppenbalance: mehr (und optional härtere) Gegner für jeden zusätzlichen Spieler.
+[*]Keine 60-FPS-Grenze: flüssiges Bild mit der Bildwiederholrate deines Monitors bei unveränderter Spielgeschwindigkeit.
+[*]Die Mod spricht jede Sprache des Spiels (13) und folgt der im Spiel eingestellten Sprache.
+[*]Koop-Oberfläche im Stil des Spiels; Gamepad-Unterstützung; Update-Prüfung der Mod.
+[/list]
+
+[size=4][b][color=#c0473a]Installation[/color][/b][/size]
+[list=1]
+[*]Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel.
+[*]Lade [font=Courier New]ZS-Coop-v<version>.zip[/font] aus dem neuesten [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]Release[/url], entpacke es und starte [font=Courier New]install.bat[/font] — es findet das Spiel selbst, legt ein Backup an und patcht deine eigene Kopie des Spiels.
+[*]Deinstallieren: [font=Courier New]uninstall.bat[/font] oder Steam → „Dateien auf Fehler überprüfen“.
+[*]Im Spiel: „Koop“ im Hauptmenü (oder F7). Alle müssen dieselbe Mod-Version nutzen.
+[/list]
+
+Vollständige Anleitung: [font=Courier New]README.txt[/font] im Release-Archiv.
+
+[size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (nenne die Mod, ihren Autor ImmortalSouull und die Seite, von der du sie geladen hast, mit Link) und sie zu Nexus Collections hinzufügen. Neu-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+Un mod no oficial que añade a [b]ZERO Sievert[/b] un modo cooperativo para [b]hasta 8 jugadores[/b]: incursiones conjuntas por Steam o por IP, un mundo compartido, caer derribado y reanimar a los compañeros, ajustes de dificultad ampliados.
+
+[color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a los desarrolladores del juego (CABO Studio / Modern Wolf). Aquí no se guardan ni se distribuyen archivos del juego: cada versión contiene un parche y un instalador que se aplican a tu propia copia del juego.[/color]
+
+[b]Versión actual: v2.1.2[/b] — descárgala en [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Las notas de cada versión (novedades, correcciones, errores conocidos) están en [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Funciones[/color][/b][/size]
+[list]
+[*]Un botón «Cooperativo» en el menú principal y en el de pausa (o F7): juega por Steam (invita hasta 7 amigos) o por IP.
+[*]Incursiones conjuntas: una zona de reunión con cuenta atrás junto al tren del anfitrión — quien esté dentro va también; los demás se unen después a la incursión en curso (en tren o desde el panel). Nunca dos incursiones separadas.
+[*]Modo escuadra (opción del anfitrión, F7 → Ajustes): el tren del anfitrión se lleva a todos los del búnker y solo el anfitrión inicia incursiones — una misión para todo el grupo.
+[*]El mismo mapa para todos; enemigos, disparos, granadas, cadáveres, botín, objetos tirados, puertas, hora del día, clima y emisiones están sincronizados. La nueva IA enemiga (juego 1.4) ve, oye y lucha contra cada jugador.
+[*]El búnker como sala: los jugadores se ven en sus bases y «Visitar» muestra el búnker de un amigo (sus módulos y bancos), mientras tu alijo, tus objetos y tu partida siguen siendo tuyos.
+[*]Derribado en lugar de muerto y reanimación: elige el objeto por su icono (ninguno / venda / botiquín) con la vida y los segundos debajo.
+[*][X] da un objeto a un compañero, en la incursión y en el búnker; comercio entre jugadores (U), equipo de un compañero (I).
+[*]La sesión sobrevive a la salida del anfitrión: otro jugador la toma. Vuelta a la sesión tras un cierre inesperado.
+[*]Chat de voz por proximidad y una radio con canales; chat de texto (Enter) y una rueda de órdenes (Z).
+[*]Panel de grupo, extracción en grupo con resumen, modo espectador tras la muerte definitiva, arrastrarse y arrastrar a un compañero derribado.
+[*]Progreso de misiones compartido con la recompensa repartida según el trabajo, encargos de grupo con el camarero, eventos en las incursiones, una arena en el búnker, botín personal y fuego amigo como ajustes, apariencia sincronizada.
+[*]Gestión de la sala (expulsar, amigos / invitación / pública), lista de partidas abiertas y de amigos que alojan, comprobación de mods y archivos.
+[*]Copias de seguridad, personajes cooperativos aparte, actualización con un clic, «Recoger registros», modo streamer, un tutorial cooperativo.
+[*]Marcadores con el botón central del ratón, compañeros en el mapa del PDA.
+[*]La experiencia, las misiones y la reputación van para quien hizo la baja.
+[*]Se ven y se oyen las animaciones, linternas, láseres y sonidos de los compañeros.
+[*]Si el anfitrión extrae, el siguiente jugador toma el mundo de la incursión; tras perder la conexión el mod se reconecta solo.
+[*]Equilibrio de grupo: más enemigos (y, si quieres, más duros) por cada jugador extra.
+[*]Sin límite de 60 FPS: imagen fluida a la frecuencia de tu monitor con la misma velocidad de juego.
+[*]El mod habla todos los idiomas del juego (13) y sigue el idioma elegido en el juego.
+[*]Interfaz cooperativa al estilo del juego; compatible con mando; comprobación de actualizaciones del mod.
+[/list]
+
+[size=4][b][color=#c0473a]Instalación[/color][/b][/size]
+[list=1]
+[*]Hace falta ZERO Sievert 1.4.13 con la actualización del 25 de noviembre de 2026. Cierra el juego.
+[*]Descarga [font=Courier New]ZS-Coop-v<versión>.zip[/font] de la última [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]versión[/url], descomprímelo y ejecuta [font=Courier New]install.bat[/font] — encuentra el juego solo, hace una copia de seguridad y parchea tu propia copia del juego.
+[*]Desinstalar: [font=Courier New]uninstall.bat[/font] o Steam → «Verificar la integridad de los archivos del juego».
+[*]En el juego: «Cooperativo» en el menú principal (o F7). Todos deben usar la misma versión del mod.
+[/list]
+
+Instrucciones completas: [font=Courier New]README.txt[/font] en el archivo de la versión.
+
+[size=4][b][color=#c0473a]Licencia[/color][/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de donde lo descargaste, con enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Condiciones completas: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Português (BR)]
+Um mod não oficial que adiciona ao [b]ZERO Sievert[/b] um modo cooperativo para [b]até 8 jogadores[/b]: incursões conjuntas pela Steam ou por IP, um mundo compartilhado, ser derrubado e reviver os companheiros, configurações de dificuldade ampliadas.
+
+[color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com os desenvolvedores do jogo (CABO Studio / Modern Wolf). Nenhum arquivo do jogo é guardado ou distribuído aqui: cada versão traz um patch e um instalador aplicados à sua própria cópia do jogo.[/color]
+
+[b]Versão atual: v2.1.2[/b] — baixe em [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. As notas de cada versão (novidades, correções, bugs conhecidos) estão em [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+
+[size=4][b][color=#c0473a]Recursos[/color][/b][/size]
+[list]
+[*]Um botão "Cooperativo" no menu principal e no menu de pausa (ou F7): jogue pela Steam (convide até 7 amigos) ou por IP.
+[*]Incursões conjuntas: uma zona de reunião com contagem regressiva ao lado do trem do anfitrião — quem estiver nela vai junto; os outros entram depois na incursão em andamento (de trem ou pelo painel). Nunca duas incursões separadas.
+[*]Modo esquadrão (opção do anfitrião, F7 → Configurações): o trem do anfitrião leva todos do bunker e só o anfitrião inicia incursões — uma missão para o grupo todo.
+[*]O mesmo mapa para todos; inimigos, tiros, granadas, corpos, saque, itens largados, portas, hora do dia, clima e emissões são sincronizados. A nova IA inimiga (jogo 1.4) vê, ouve e combate cada jogador.
+[*]O bunker como saguão: os jogadores se veem nas bases e "Visitar" mostra o bunker de um amigo (módulos e bancadas), enquanto seu estoque, seus itens e seu save continuam seus.
+[*]Derrubado em vez de morto e reviver: escolha o item pelo ícone (nenhum / bandagem / kit médico) com a vida e os segundos embaixo.
+[*][X] entrega um item a um companheiro, na incursão e no bunker; troca entre jogadores (U), equipamento de um companheiro (I).
+[*]A sessão continua quando o anfitrião sai: outro jogador assume. Volta à sessão depois de um travamento.
+[*]Chat de voz por proximidade e um rádio com canais; chat de texto (Enter) e uma roda de comandos (Z).
+[*]Painel do grupo, extração em grupo com resumo, modo espectador após a morte definitiva, rastejar e arrastar um companheiro derrubado.
+[*]Progresso de missões compartilhado com a recompensa dividida pelo trabalho, tarefas de grupo com o barman, eventos nas incursões, uma arena no bunker, saque pessoal e fogo amigo como opções, aparência sincronizada.
+[*]Gerenciamento do saguão (expulsar, amigos / convite / público), lista de partidas abertas e de amigos hospedando, verificação de mods e arquivos.
+[*]Backups de saves, personagens cooperativos separados, atualização com um clique, "Coletar logs", modo streamer, um tutorial cooperativo.
+[*]Marcadores com o botão do meio do mouse, companheiros no mapa do PDA.
+[*]XP, missões e reputação vão para quem fez o abate.
+[*]Animações, lanternas, lasers e sons dos companheiros são vistos e ouvidos.
+[*]Se o anfitrião extrair, o próximo jogador assume o mundo da incursão; após perder a conexão o mod reconecta sozinho.
+[*]Equilíbrio de grupo: mais inimigos (e, se quiser, mais fortes) para cada jogador extra.
+[*]Sem limite de 60 FPS: imagem suave na taxa do seu monitor, com a mesma velocidade de jogo.
+[*]O mod fala todos os idiomas do jogo (13) e segue o idioma escolhido no jogo.
+[*]Interface cooperativa no estilo do jogo; suporte a controle; verificação de atualizações do mod.
+[/list]
+
+[size=4][b][color=#c0473a]Instalação[/color][/b][/size]
+[list=1]
+[*]É preciso ter o ZERO Sievert 1.4.13 com a atualização de 25 de novembro de 2026. Feche o jogo.
+[*]Baixe [font=Courier New]ZS-Coop-v<versão>.zip[/font] da [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]versão[/url] mais recente, descompacte e execute [font=Courier New]install.bat[/font] — ele encontra o jogo sozinho, faz um backup e aplica o patch na sua própria cópia do jogo.
+[*]Desinstalar: [font=Courier New]uninstall.bat[/font] ou Steam → "Verificar integridade dos arquivos do jogo".
+[*]No jogo: "Cooperativo" no menu principal (ou F7). Todos precisam usar a mesma versão do mod.
+[/list]
+
+Instruções completas: [font=Courier New]README.txt[/font] no arquivo da versão.
+
+[size=4][b][color=#c0473a]Licença[/color][/b][/size]
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele só é publicado aqui no GitHub e no [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, o autor ImmortalSouull e a página de onde baixou, com link) e adicioná-lo a Nexus Collections. Reenvios, versões modificadas, traduções e reaproveitamento do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=简体中文]
+一个非官方模组，为 [b]ZERO Sievert[/b] 加入[b]最多 8 人[/b]的合作模式：通过 Steam 或 IP 一起突袭、共享世界、 倒地与救援队友、更丰富的难度设置。
+
+[color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与游戏开发者（CABO Studio / Modern Wolf）无关。这里不存放、 不分发任何游戏文件：每个版本只包含补丁和安装程序，作用于你自己的游戏副本。[/color]
+
+[b]当前版本：v2.1.2[/b] — 在 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url] 下载。每个版本的说明（新内容、修复、已知问题）见 [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url]。
+
+[size=4][b][color=#c0473a]功能[/color][/b][/size]
+[list]
+[*]主菜单和暂停菜单中的“合作”按钮（或 F7）：通过 Steam 游玩（最多邀请 7 位好友）或通过 IP 连接。
+[*]共同突袭：房主的列车旁有带倒计时的集合区——站在里面的人一起出发；其他人之后可以加入正在进行的突袭（乘列车或通过面板）。 不会出现两场分开的突袭。
+[*]小队模式（房主选项，F7 → 设置）：房主的列车带走地堡里的所有人，只有房主能开始突袭——全队一个任务。
+[*]所有人的地图相同；敌人、射击、手雷、尸体、战利品、掉落物、门、时间、天气和辐射风暴都会同步。新版敌人 AI（游戏 1.4） 能看到、听到并攻击每一位玩家。
+[*]地堡即大厅：玩家能在各自的基地里看到彼此，“拜访”可以查看好友的地堡（模块和工作台），而你的仓库、物品和存档仍然是你自己的。
+[*]倒地而不是死亡，可以救援：按图标选择物品（无 / 绷带 / 医疗包），下方显示生命值和秒数。
+[*][X] 把物品交给队友（突袭中和地堡里都可以）；玩家之间交易（U），查看队友装备（I）。
+[*]房主离开后会话不会结束：由另一位玩家接管。游戏崩溃后可以回到会话。
+[*]近距离语音和带频道的无线电；文字聊天（Enter）和指令轮盘（Z）。
+[*]队伍面板、带突袭总结的集体撤离、最终死亡后观战、爬行以及拖拽倒地的队友。
+[*]共享任务进度，奖励按贡献分配；酒保处的小队任务、突袭事件、地堡竞技场、个人战利品与友军伤害设置、外观同步。
+[*]大厅管理（踢出、好友 / 邀请 / 公开）、开放房间和正在开房的好友列表、模组与文件检查。
+[*]存档备份、独立的合作角色、一键更新、“收集日志”、主播模式、合作教程。
+[*]鼠标中键标记，队友显示在 PDA 地图上。
+[*]经验、任务和声望归击杀者所有。
+[*]能看到并听到队友的动画、手电、激光和声音。
+[*]房主撤离后，下一位玩家接管突袭世界；断线后模组会自动重连。
+[*]队伍平衡：每多一名玩家，敌人更多（也可选择更强）。
+[*]没有 60 FPS 上限：按显示器刷新率流畅显示，游戏速度不变。
+[*]模组支持游戏的全部 13 种语言，并跟随游戏中设置的语言。
+[*]游戏风格的合作界面；支持手柄；模组更新检查。
+[/list]
+
+[size=4][b][color=#c0473a]安装[/color][/b][/size]
+[list=1]
+[*]需要 ZERO Sievert 1.4.13 及 2026 年 11 月 25 日的更新。关闭游戏。
+[*]从最新的 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]发布页[/url] 下载 [font=Courier New]ZS-Coop-v<版本>.zip[/font]，解压后运行 [font=Courier New]install.bat[/font]——它会自动找到游戏、 创建备份，并为你自己的游戏副本打补丁。
+[*]卸载：运行 [font=Courier New]uninstall.bat[/font]，或在 Steam 中“验证游戏文件的完整性”。
+[*]游戏中：主菜单的“合作”（或 F7）。所有人必须使用相同的模组版本。
+[/list]
+
+完整说明：发布压缩包中的 [font=Courier New]README.txt[/font]。
+
+[size=4][b][color=#c0473a]许可[/color][/b][/size]
+© 2026 ImmortalSouull。保留所有权利——本模组[b]不是开源的[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url]。你可以游玩、在视频和直播中展示（注明模组名、作者 ImmortalSouull 以及下载页面并附链接），也可以加入 Nexus Collections。重新上传、修改版本、翻译和复用代码需要我的许可——Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。
 [/spoiler]
 
 [center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/zerosievert-coop]GitHub[/url] · [url=https://www.nexusmods.com/zerosievert/mods/253]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]
