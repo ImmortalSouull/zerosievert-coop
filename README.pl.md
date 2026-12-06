@@ -20,7 +20,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 >
 > Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.
 
-**Aktualna wersja: v2.1.2** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
+**Aktualna wersja: v2.1.3** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
 (nowości, poprawki, znane błędy) są w [docs/releases](docs/releases).
 
 ## Możliwości
@@ -60,6 +60,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 - Mod mówi w każdym języku gry (13) i sam przełącza się za językiem ustawionym w grze.
 - Interfejs kooperacji w stylu gry; obsługa pada w menu kooperacji i przy podnoszeniu; sprawdzanie
   aktualizacji moda.
+- Klawisze moda (głos, koło komend, wymiana, wyposażenie towarzysza) można zmienić, port UDP też; dołączanie przez `IP:port`.
 
 ## Instalacja
 1. Wymagane ZERO Sievert 1.4.13 z aktualizacją z 25 listopada 2026. Zamknij grę.

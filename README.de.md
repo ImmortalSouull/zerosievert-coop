@@ -19,7 +19,7 @@ Schwierigkeitseinstellungen.
 > Entwicklern des Spiels (CABO Studio / Modern Wolf). Hier werden keine Spieldateien gespeichert oder verbreitet:
 > Ein Release enthält einen Patch und einen Installer, die auf deine eigene Kopie des Spiels angewendet werden.
 
-**Aktuelle Version: v2.1.2** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
+**Aktuelle Version: v2.1.3** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
 Fehlerbehebungen, bekannte Fehler) findest du in [docs/releases](docs/releases).
 
 ## Funktionen
@@ -55,6 +55,7 @@ Fehlerbehebungen, bekannte Fehler) findest du in [docs/releases](docs/releases).
 - Keine 60-FPS-Grenze: flüssiges Bild mit der Bildwiederholrate deines Monitors bei unveränderter Spielgeschwindigkeit.
 - Die Mod spricht jede Sprache des Spiels (13) und folgt der im Spiel eingestellten Sprache.
 - Koop-Oberfläche im Stil des Spiels; Gamepad-Unterstützung; Update-Prüfung der Mod.
+- Mod-Tasten (Sprachchat, Befehlsrad, Handel, Ausrüstung des Teamkameraden) frei belegbar, UDP-Port einstellbar; Beitreten per `IP:Port`.
 
 ## Installation
 1. Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel.

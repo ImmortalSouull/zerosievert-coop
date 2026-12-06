@@ -19,7 +19,7 @@ dificuldade ampliadas.
 > jogo (CABO Studio / Modern Wolf). Nenhum arquivo do jogo é guardado ou distribuído aqui: cada versão traz um patch
 > e um instalador aplicados à sua própria cópia do jogo.
 
-**Versão atual: v2.1.2** — baixe em [Releases](../../releases). As notas de cada versão (novidades, correções,
+**Versão atual: v2.1.3** — baixe em [Releases](../../releases). As notas de cada versão (novidades, correções,
 bugs conhecidos) estão em [docs/releases](docs/releases).
 
 ## Recursos
@@ -54,6 +54,7 @@ bugs conhecidos) estão em [docs/releases](docs/releases).
 - Sem limite de 60 FPS: imagem suave na taxa do seu monitor, com a mesma velocidade de jogo.
 - O mod fala todos os idiomas do jogo (13) e segue o idioma escolhido no jogo.
 - Interface cooperativa no estilo do jogo; suporte a controle; verificação de atualizações do mod.
+- Teclas do mod (voz, roda de comandos, troca, equipamento do colega) remapeáveis e porta UDP configurável; entrar com `IP:porta`.
 
 ## Instalação
 1. É preciso ter o ZERO Sievert 1.4.13 com a atualização de 25 de novembro de 2026. Feche o jogo.

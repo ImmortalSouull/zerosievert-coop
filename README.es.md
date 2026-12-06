@@ -19,7 +19,7 @@ dificultad ampliados.
 > (CABO Studio / Modern Wolf). Aquí no se guardan ni se distribuyen archivos del juego: cada versión contiene un
 > parche y un instalador que se aplican a tu propia copia del juego.
 
-**Versión actual: v2.1.2** — descárgala en [Releases](../../releases). Las notas de cada versión (novedades,
+**Versión actual: v2.1.3** — descárgala en [Releases](../../releases). Las notas de cada versión (novedades,
 correcciones, errores conocidos) están en [docs/releases](docs/releases).
 
 ## Funciones
@@ -55,6 +55,7 @@ correcciones, errores conocidos) están en [docs/releases](docs/releases).
 - Sin límite de 60 FPS: imagen fluida a la frecuencia de tu monitor con la misma velocidad de juego.
 - El mod habla todos los idiomas del juego (13) y sigue el idioma elegido en el juego.
 - Interfaz cooperativa al estilo del juego; compatible con mando; comprobación de actualizaciones del mod.
+- Teclas del mod (voz, rueda de órdenes, comercio, equipo del compañero) reasignables y puerto UDP configurable; unirse con `IP:puerto`.
 
 ## Instalación
 1. Hace falta ZERO Sievert 1.4.13 con la actualización del 25 de noviembre de 2026. Cierra el juego.

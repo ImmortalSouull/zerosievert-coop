@@ -18,7 +18,7 @@ IP, a shared world, getting downed and reviving teammates, extended difficulty s
 > (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and
 > an installer that are applied to your own copy of the game.
 
-**Current version: v2.1.2** — download it from [Releases](../../releases). Notes for every version (what's
+**Current version: v2.1.3** — download it from [Releases](../../releases). Notes for every version (what's
 new, fixes, known bugs) are in [docs/releases](docs/releases).
 
 ## Features
@@ -53,6 +53,7 @@ new, fixes, known bugs) are in [docs/releases](docs/releases).
 - No 60 FPS cap: smooth picture at your monitor's refresh rate with unchanged game speed.
 - The mod speaks every language of the game (13) and follows the language set in the game.
 - Co-op interface in the game's style; gamepad support in the co-op menu and when reviving; mod update check.
+- Rebindable mod keys (voice, command wheel, trade, teammate's gear) and a configurable UDP port; join by `IP:port`.
 
 ## Installation
 1. ZERO Sievert 1.4.13 with the 25 November 2026 update is required. Close the game.
