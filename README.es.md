@@ -19,7 +19,7 @@ dificultad ampliados.
 > (CABO Studio / Modern Wolf). Aquí no se guardan ni se distribuyen archivos del juego: cada versión contiene un
 > parche y un instalador que se aplican a tu propia copia del juego.
 
-**Versión actual: v2.1.3** — descárgala en [Releases](../../releases). Las notas de cada versión (novedades,
+**Versión actual: v2.1.4** — descárgala en [Releases](../../releases). Las notas de cada versión (novedades,
 correcciones, errores conocidos) están en [docs/releases](docs/releases).
 
 ## Funciones

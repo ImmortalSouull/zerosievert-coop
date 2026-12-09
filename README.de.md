@@ -19,7 +19,7 @@ Schwierigkeitseinstellungen.
 > Entwicklern des Spiels (CABO Studio / Modern Wolf). Hier werden keine Spieldateien gespeichert oder verbreitet:
 > Ein Release enthält einen Patch und einen Installer, die auf deine eigene Kopie des Spiels angewendet werden.
 
-**Aktuelle Version: v2.1.3** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
+**Aktuelle Version: v2.1.4** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
 Fehlerbehebungen, bekannte Fehler) findest du in [docs/releases](docs/releases).
 
 ## Funktionen
