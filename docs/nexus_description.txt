@@ -2,6 +2,8 @@ An unofficial mod that adds co-op for [b]up to 8 players[/b] to [b]ZERO Sievert[
 
 [color=#9a948e]The mod was made with AI (Claude) to the player's design. It is not affiliated with the game's developers (CABO Studio / Modern Wolf). No game files are stored or distributed here: a release contains a patch and an installer that are applied to your own copy of the game.[/color]
 
+[color=#9a948e][b]ZERO Sievert now has official co-op.[/b] Since update 1.5 "Nuclear Winter" the game has its own online co-op for up to 4 players, built from four community co-op mods, this one among them. The developers invited the modders, and the author of this mod is in the game's "Online Co-Op Support" credits and in the [url=https://store.steampowered.com/news/app/1782120]1.5 announcement on Steam[/url]. Thank you, CABO Studio! On ZERO Sievert 1.5 and newer, play the official co-op; this mod is for game version 1.4.13.[/color]
+
 [b]Current version: v2.1.4[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Features[/color][/b][/size]
@@ -47,6 +49,8 @@ Full instructions: [font=Courier New]README.txt[/font] in the release archive.
 Неофициальный мод, который добавляет в [b]ZERO Sievert[/b] кооператив [b]до 8 игроков[/b]: совместные рейды через Steam или по IP, общий мир, ранения и поднятие напарников, расширенную настройку сложности.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) по дизайну игрока. Он не связан с разработчиками игры (CABO Studio / Modern Wolf). Файлы игры здесь не хранятся и не распространяются: релиз содержит патч и установщик, которые применяются к вашей собственной копии игры.[/color]
+
+[color=#9a948e][b]В ZERO Sievert теперь есть официальный кооп.[/b] С обновления 1.5 «Nuclear Winter» в игре свой онлайн-кооп до 4 игроков, собранный из четырёх кооп-модов сообщества, и этот мод среди них. Разработчики позвали авторов модов, и автор этого мода есть в титрах игры (Online Co-Op Support) и в [url=https://store.steampowered.com/news/app/1782120]анонсе 1.5 в Steam[/url]. Спасибо, CABO Studio! На ZERO Sievert 1.5 и новее играйте в официальный кооп, этот мод — для версии игры 1.4.13.[/color]
 
 [b]Текущая версия: v2.1.4[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
@@ -95,6 +99,8 @@ Nieoficjalny mod, który dodaje do [b]ZERO Sievert[/b] tryb kooperacji dla [b]ma
 
 [color=#9a948e]Mod został zrobiony przy pomocy AI (Claude) według projektu gracza. Nie jest powiązany z twórcami gry (CABO Studio / Modern Wolf). Pliki gry nie są tu przechowywane ani rozpowszechniane: wydanie zawiera łatkę i instalator, które modyfikują Twoją własną kopię gry.  Tłumaczenie przygotowane przy pomocy AI — jeśli coś brzmi dziwnie, daj znać.[/color]
 
+[color=#9a948e][b]ZERO Sievert ma teraz oficjalny co-op.[/b] Od aktualizacji 1.5 „Nuclear Winter” gra ma własny co-op online do 4 graczy, zbudowany z czterech społecznościowych modów co-op, w tym z tego. Twórcy zaprosili modderów, a autor tego moda jest w napisach gry (Online Co-Op Support) i w [url=https://store.steampowered.com/news/app/1782120]zapowiedzi 1.5 na Steamie[/url]. Dziękujemy, CABO Studio! Na ZERO Sievert 1.5 i nowszym grajcie w oficjalny co-op; ten mod jest dla wersji gry 1.4.13.[/color]
+
 [b]Aktualna wersja: v2.1.4[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Możliwości[/color][/b][/size]
@@ -141,6 +147,8 @@ Pełna instrukcja: [font=Courier New]README.txt[/font] w archiwum wydania (sekcj
 Eine inoffizielle Mod, die [b]ZERO Sievert[/b] einen Koop-Modus für [b]bis zu 8 Spieler[/b] hinzufügt: gemeinsame Raids über Steam oder per IP, eine gemeinsame Welt, Niederschlagen und Wiederbeleben von Mitspielern, erweiterte Schwierigkeitseinstellungen.
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) nach dem Entwurf eines Spielers erstellt. Sie steht in keiner Verbindung zu den Entwicklern des Spiels (CABO Studio / Modern Wolf). Hier werden keine Spieldateien gespeichert oder verbreitet: Ein Release enthält einen Patch und einen Installer, die auf deine eigene Kopie des Spiels angewendet werden.[/color]
+
+[color=#9a948e][b]ZERO Sievert hat jetzt offiziellen Koop.[/b] Seit dem Update 1.5 „Nuclear Winter“ hat das Spiel einen eigenen Online-Koop für bis zu 4 Spieler, entstanden aus vier Koop-Mods der Community, darunter diese. Die Entwickler haben die Modder eingeladen, und der Autor dieser Mod steht in den Credits des Spiels (Online Co-Op Support) und in der [url=https://store.steampowered.com/news/app/1782120]1.5-Ankündigung auf Steam[/url]. Danke, CABO Studio! Auf ZERO Sievert 1.5 und neuer spielt den offiziellen Koop; diese Mod ist für die Spielversion 1.4.13.[/color]
 
 [b]Aktuelle Version: v2.1.4[/b] — Download unter [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Hinweise zu jeder Version (Neues, Fehlerbehebungen, bekannte Fehler) findest du in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
@@ -189,6 +197,8 @@ Un mod no oficial que añade a [b]ZERO Sievert[/b] un modo cooperativo para [b]h
 
 [color=#9a948e]El mod se hizo con IA (Claude) según el diseño de un jugador. No está afiliado a los desarrolladores del juego (CABO Studio / Modern Wolf). Aquí no se guardan ni se distribuyen archivos del juego: cada versión contiene un parche y un instalador que se aplican a tu propia copia del juego.[/color]
 
+[color=#9a948e][b]ZERO Sievert ya tiene cooperativo oficial.[/b] Desde la actualización 1.5 «Nuclear Winter», el juego tiene su propio cooperativo en línea para hasta 4 jugadores, creado a partir de cuatro mods cooperativos de la comunidad, entre ellos este. Los desarrolladores invitaron a los modders, y el autor de este mod aparece en los créditos del juego (Online Co-Op Support) y en el [url=https://store.steampowered.com/news/app/1782120]anuncio de la 1.5 en Steam[/url]. ¡Gracias, CABO Studio! En ZERO Sievert 1.5 o posterior, jugad el cooperativo oficial; este mod es para la versión 1.4.13 del juego.[/color]
+
 [b]Versión actual: v2.1.4[/b] — descárgala en [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Las notas de cada versión (novedades, correcciones, errores conocidos) están en [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Funciones[/color][/b][/size]
@@ -236,6 +246,8 @@ Um mod não oficial que adiciona ao [b]ZERO Sievert[/b] um modo cooperativo para
 
 [color=#9a948e]O mod foi feito com IA (Claude) a partir do projeto de um jogador. Ele não tem ligação com os desenvolvedores do jogo (CABO Studio / Modern Wolf). Nenhum arquivo do jogo é guardado ou distribuído aqui: cada versão traz um patch e um instalador aplicados à sua própria cópia do jogo.[/color]
 
+[color=#9a948e][b]ZERO Sievert agora tem co-op oficial.[/b] Desde a atualização 1.5 "Nuclear Winter", o jogo tem seu próprio co-op online para até 4 jogadores, criado a partir de quatro mods co-op da comunidade, entre eles este. Os desenvolvedores convidaram os modders, e o autor deste mod está nos créditos do jogo (Online Co-Op Support) e no [url=https://store.steampowered.com/news/app/1782120]anúncio da 1.5 na Steam[/url]. Obrigado, CABO Studio! No ZERO Sievert 1.5 ou mais recente, jogue o co-op oficial; este mod é para a versão 1.4.13 do jogo.[/color]
+
 [b]Versão atual: v2.1.4[/b] — baixe em [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. As notas de cada versão (novidades, correções, bugs conhecidos) estão em [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Recursos[/color][/b][/size]
@@ -282,6 +294,8 @@ Instruções completas: [font=Courier New]README.txt[/font] no arquivo da versã
 一个非官方模组，为 [b]ZERO Sievert[/b] 加入[b]最多 8 人[/b]的合作模式：通过 Steam 或 IP 一起突袭、共享世界、 倒地与救援队友、更丰富的难度设置。
 
 [color=#9a948e]本模组由 AI（Claude）按照一位玩家的设计制作，与游戏开发者（CABO Studio / Modern Wolf）无关。这里不存放、 不分发任何游戏文件：每个版本只包含补丁和安装程序，作用于你自己的游戏副本。[/color]
+
+[color=#9a948e][b]ZERO Sievert 现已加入官方联机合作。[/b] 自 1.5「Nuclear Winter」更新起，游戏自带最多 4 人的在线合作模式，它由四个社区联机模组融合而成，本模组便是其中之一。开发者邀请了各位模组作者，本模组作者已列入游戏制作人员名单（Online Co-Op Support）以及 [url=https://store.steampowered.com/news/app/1782120]Steam 上的 1.5 更新公告[/url]。感谢 CABO Studio！ZERO Sievert 1.5 及更新版本请使用官方合作模式；本模组适用于游戏版本 1.4.13。[/color]
 
 [b]当前版本：v2.1.4[/b] — 在 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url] 下载。每个版本的说明（新内容、修复、已知问题）见 [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url]。
 
