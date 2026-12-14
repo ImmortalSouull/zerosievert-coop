@@ -4,7 +4,7 @@ An unofficial mod that adds co-op for [b]up to 8 players[/b] to [b]ZERO Sievert[
 
 [color=#9a948e][b]ZERO Sievert now has official co-op.[/b] Since update 1.5 "Nuclear Winter" the game has its own online co-op for up to 4 players, built from four community co-op mods, this one among them. The developers invited the modders, and the author of this mod is in the game's "Online Co-Op Support" credits and in the [url=https://store.steampowered.com/news/app/1782120]1.5 announcement on Steam[/url]. Thank you, CABO Studio! On ZERO Sievert 1.5 and newer, play the official co-op; this mod is for game version 1.4.13.[/color]
 
-[b]Current version: v2.1.4[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Current version: v2.1.5[/b] — download it from [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Features[/color][/b][/size]
 [list]
@@ -34,7 +34,7 @@ An unofficial mod that adds co-op for [b]up to 8 players[/b] to [b]ZERO Sievert[
 
 [size=4][b][color=#c0473a]Installation[/color][/b][/size]
 [list=1]
-[*]ZERO Sievert 1.4.13 with the 25 November 2026 update is required. Close the game.
+[*]ZERO Sievert 1.4.13 with the 25 November 2026 update is required. Close the game. On 1.5 and newer the installer changes nothing and tells you so: play the official co-op there.
 [*]Download [font=Courier New]ZS-Coop-v<version>.zip[/font] from the latest [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]release[/url], unpack it and run [font=Courier New]install.bat[/font] — it finds the game by itself, makes a backup and patches your own copy of the game.
 [*]Uninstall: [font=Courier New]uninstall.bat[/font] or Steam → "Verify integrity of game files".
 [*]In game: "Co-op" in the main menu (or F7). Everybody must use the same mod version. The main menu shows the mod version in its corner.
@@ -52,7 +52,7 @@ Full instructions: [font=Courier New]README.txt[/font] in the release archive.
 
 [color=#9a948e][b]В ZERO Sievert теперь есть официальный кооп.[/b] С обновления 1.5 «Nuclear Winter» в игре свой онлайн-кооп до 4 игроков, собранный из четырёх кооп-модов сообщества, и этот мод среди них. Разработчики позвали авторов модов, и автор этого мода есть в титрах игры (Online Co-Op Support) и в [url=https://store.steampowered.com/news/app/1782120]анонсе 1.5 в Steam[/url]. Спасибо, CABO Studio! На ZERO Sievert 1.5 и новее играйте в официальный кооп, этот мод — для версии игры 1.4.13.[/color]
 
-[b]Текущая версия: v2.1.4[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: v2.1.5[/b] — скачать в разделе [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Описания всех версий, списки исправлений и известных багов — в [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Возможности[/color][/b][/size]
 [list]
@@ -82,7 +82,7 @@ Full instructions: [font=Courier New]README.txt[/font] in the release archive.
 
 [size=4][b][color=#c0473a]Установка[/color][/b][/size]
 [list=1]
-[*]Нужна ZERO Sievert 1.4.13 с обновлением от 25 ноября 2026. Закройте игру.
+[*]Нужна ZERO Sievert 1.4.13 с обновлением от 25 ноября 2026. Закройте игру. На 1.5 и новее установщик ничего не меняет и сообщает об этом: там играйте в официальный кооператив.
 [*]Скачайте [font=Courier New]ZS-Coop-v<версия>.zip[/font] из последнего [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]релиза[/url], распакуйте и запустите [font=Courier New]install.bat[/font] — он сам найдёт игру, сделает резервную копию и пропатчит вашу копию игры.
 [*]Удаление: [font=Courier New]uninstall.bat[/font] или Steam → «Проверить целостность файлов».
 [*]В игре — «Кооператив» в главном меню (или F7). Версии мода у всех игроков должны совпадать. Версия мода видна в углу главного меню.
@@ -101,7 +101,7 @@ Nieoficjalny mod, który dodaje do [b]ZERO Sievert[/b] tryb kooperacji dla [b]ma
 
 [color=#9a948e][b]ZERO Sievert ma teraz oficjalny co-op.[/b] Od aktualizacji 1.5 „Nuclear Winter” gra ma własny co-op online do 4 graczy, zbudowany z czterech społecznościowych modów co-op, w tym z tego. Twórcy zaprosili modderów, a autor tego moda jest w napisach gry (Online Co-Op Support) i w [url=https://store.steampowered.com/news/app/1782120]zapowiedzi 1.5 na Steamie[/url]. Dziękujemy, CABO Studio! Na ZERO Sievert 1.5 i nowszym grajcie w oficjalny co-op; ten mod jest dla wersji gry 1.4.13.[/color]
 
-[b]Aktualna wersja: v2.1.4[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktualna wersja: v2.1.5[/b] — do pobrania w sekcji [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Opisy wszystkich wersji (nowości, poprawki, znane błędy) są w [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Możliwości[/color][/b][/size]
 [list]
@@ -131,7 +131,7 @@ Nieoficjalny mod, który dodaje do [b]ZERO Sievert[/b] tryb kooperacji dla [b]ma
 
 [size=4][b][color=#c0473a]Instalacja[/color][/b][/size]
 [list=1]
-[*]Wymagane ZERO Sievert 1.4.13 z aktualizacją z 25 listopada 2026. Zamknij grę.
+[*]Wymagane ZERO Sievert 1.4.13 z aktualizacją z 25 listopada 2026. Zamknij grę. Na 1.5 i nowszych instalator niczego nie zmienia i o tym informuje: tam graj w oficjalną kooperację.
 [*]Pobierz [font=Courier New]ZS-Coop-v<wersja>.zip[/font] z najnowszego [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]wydania[/url], rozpakuj i uruchom [font=Courier New]install.bat[/font] — sam znajdzie grę, zrobi kopię zapasową i nałoży łatkę na Twoją kopię gry.
 [*]Odinstalowanie: [font=Courier New]uninstall.bat[/font] lub Steam → „Zweryfikuj spójność plików gry”.
 [*]W grze: „Kooperacja” w menu głównym (lub F7). Wszyscy gracze muszą mieć tę samą wersję moda. Wersja moda jest widoczna w rogu menu głównego.
@@ -150,7 +150,7 @@ Eine inoffizielle Mod, die [b]ZERO Sievert[/b] einen Koop-Modus für [b]bis zu 8
 
 [color=#9a948e][b]ZERO Sievert hat jetzt offiziellen Koop.[/b] Seit dem Update 1.5 „Nuclear Winter“ hat das Spiel einen eigenen Online-Koop für bis zu 4 Spieler, entstanden aus vier Koop-Mods der Community, darunter diese. Die Entwickler haben die Modder eingeladen, und der Autor dieser Mod steht in den Credits des Spiels (Online Co-Op Support) und in der [url=https://store.steampowered.com/news/app/1782120]1.5-Ankündigung auf Steam[/url]. Danke, CABO Studio! Auf ZERO Sievert 1.5 und neuer spielt den offiziellen Koop; diese Mod ist für die Spielversion 1.4.13.[/color]
 
-[b]Aktuelle Version: v2.1.4[/b] — Download unter [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Hinweise zu jeder Version (Neues, Fehlerbehebungen, bekannte Fehler) findest du in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Aktuelle Version: v2.1.5[/b] — Download unter [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Hinweise zu jeder Version (Neues, Fehlerbehebungen, bekannte Fehler) findest du in [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Funktionen[/color][/b][/size]
 [list]
@@ -180,7 +180,7 @@ Eine inoffizielle Mod, die [b]ZERO Sievert[/b] einen Koop-Modus für [b]bis zu 8
 
 [size=4][b][color=#c0473a]Installation[/color][/b][/size]
 [list=1]
-[*]Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel.
+[*]Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel. Ab 1.5 ändert der Installer nichts und sagt das auch: Spiel dort den offiziellen Koop-Modus.
 [*]Lade [font=Courier New]ZS-Coop-v<version>.zip[/font] aus dem neuesten [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]Release[/url], entpacke es und starte [font=Courier New]install.bat[/font] — es findet das Spiel selbst, legt ein Backup an und patcht deine eigene Kopie des Spiels.
 [*]Deinstallieren: [font=Courier New]uninstall.bat[/font] oder Steam → „Dateien auf Fehler überprüfen“.
 [*]Im Spiel: „Koop“ im Hauptmenü (oder F7). Alle müssen dieselbe Mod-Version nutzen.
@@ -199,7 +199,7 @@ Un mod no oficial que añade a [b]ZERO Sievert[/b] un modo cooperativo para [b]h
 
 [color=#9a948e][b]ZERO Sievert ya tiene cooperativo oficial.[/b] Desde la actualización 1.5 «Nuclear Winter», el juego tiene su propio cooperativo en línea para hasta 4 jugadores, creado a partir de cuatro mods cooperativos de la comunidad, entre ellos este. Los desarrolladores invitaron a los modders, y el autor de este mod aparece en los créditos del juego (Online Co-Op Support) y en el [url=https://store.steampowered.com/news/app/1782120]anuncio de la 1.5 en Steam[/url]. ¡Gracias, CABO Studio! En ZERO Sievert 1.5 o posterior, jugad el cooperativo oficial; este mod es para la versión 1.4.13 del juego.[/color]
 
-[b]Versión actual: v2.1.4[/b] — descárgala en [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Las notas de cada versión (novedades, correcciones, errores conocidos) están en [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versión actual: v2.1.5[/b] — descárgala en [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. Las notas de cada versión (novedades, correcciones, errores conocidos) están en [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Funciones[/color][/b][/size]
 [list]
@@ -229,7 +229,7 @@ Un mod no oficial que añade a [b]ZERO Sievert[/b] un modo cooperativo para [b]h
 
 [size=4][b][color=#c0473a]Instalación[/color][/b][/size]
 [list=1]
-[*]Hace falta ZERO Sievert 1.4.13 con la actualización del 25 de noviembre de 2026. Cierra el juego.
+[*]Hace falta ZERO Sievert 1.4.13 con la actualización del 25 de noviembre de 2026. Cierra el juego. En la 1.5 y posteriores el instalador no cambia nada y lo avisa: ahí juega el cooperativo oficial.
 [*]Descarga [font=Courier New]ZS-Coop-v<versión>.zip[/font] de la última [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]versión[/url], descomprímelo y ejecuta [font=Courier New]install.bat[/font] — encuentra el juego solo, hace una copia de seguridad y parchea tu propia copia del juego.
 [*]Desinstalar: [font=Courier New]uninstall.bat[/font] o Steam → «Verificar la integridad de los archivos del juego».
 [*]En el juego: «Cooperativo» en el menú principal (o F7). Todos deben usar la misma versión del mod.
@@ -248,7 +248,7 @@ Um mod não oficial que adiciona ao [b]ZERO Sievert[/b] um modo cooperativo para
 
 [color=#9a948e][b]ZERO Sievert agora tem co-op oficial.[/b] Desde a atualização 1.5 "Nuclear Winter", o jogo tem seu próprio co-op online para até 4 jogadores, criado a partir de quatro mods co-op da comunidade, entre eles este. Os desenvolvedores convidaram os modders, e o autor deste mod está nos créditos do jogo (Online Co-Op Support) e no [url=https://store.steampowered.com/news/app/1782120]anúncio da 1.5 na Steam[/url]. Obrigado, CABO Studio! No ZERO Sievert 1.5 ou mais recente, jogue o co-op oficial; este mod é para a versão 1.4.13 do jogo.[/color]
 
-[b]Versão atual: v2.1.4[/b] — baixe em [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. As notas de cada versão (novidades, correções, bugs conhecidos) estão em [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
+[b]Versão atual: v2.1.5[/b] — baixe em [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url]. As notas de cada versão (novidades, correções, bugs conhecidos) estão em [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url].
 
 [size=4][b][color=#c0473a]Recursos[/color][/b][/size]
 [list]
@@ -278,7 +278,7 @@ Um mod não oficial que adiciona ao [b]ZERO Sievert[/b] um modo cooperativo para
 
 [size=4][b][color=#c0473a]Instalação[/color][/b][/size]
 [list=1]
-[*]É preciso ter o ZERO Sievert 1.4.13 com a atualização de 25 de novembro de 2026. Feche o jogo.
+[*]É preciso ter o ZERO Sievert 1.4.13 com a atualização de 25 de novembro de 2026. Feche o jogo. Na 1.5 e mais novas o instalador não altera nada e avisa: nelas, jogue o co-op oficial.
 [*]Baixe [font=Courier New]ZS-Coop-v<versão>.zip[/font] da [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]versão[/url] mais recente, descompacte e execute [font=Courier New]install.bat[/font] — ele encontra o jogo sozinho, faz um backup e aplica o patch na sua própria cópia do jogo.
 [*]Desinstalar: [font=Courier New]uninstall.bat[/font] ou Steam → "Verificar integridade dos arquivos do jogo".
 [*]No jogo: "Cooperativo" no menu principal (ou F7). Todos precisam usar a mesma versão do mod.
@@ -297,7 +297,7 @@ Instruções completas: [font=Courier New]README.txt[/font] no arquivo da versã
 
 [color=#9a948e][b]ZERO Sievert 现已加入官方联机合作。[/b] 自 1.5「Nuclear Winter」更新起，游戏自带最多 4 人的在线合作模式，它由四个社区联机模组融合而成，本模组便是其中之一。开发者邀请了各位模组作者，本模组作者已列入游戏制作人员名单（Online Co-Op Support）以及 [url=https://store.steampowered.com/news/app/1782120]Steam 上的 1.5 更新公告[/url]。感谢 CABO Studio！ZERO Sievert 1.5 及更新版本请使用官方合作模式；本模组适用于游戏版本 1.4.13。[/color]
 
-[b]当前版本：v2.1.4[/b] — 在 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url] 下载。每个版本的说明（新内容、修复、已知问题）见 [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url]。
+[b]当前版本：v2.1.5[/b] — 在 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases]Releases[/url] 下载。每个版本的说明（新内容、修复、已知问题）见 [url=https://github.com/ImmortalSouull/zerosievert-coop/blob/main/docs/releases]docs/releases[/url]。
 
 [size=4][b][color=#c0473a]功能[/color][/b][/size]
 [list]
@@ -327,7 +327,7 @@ Instruções completas: [font=Courier New]README.txt[/font] no arquivo da versã
 
 [size=4][b][color=#c0473a]安装[/color][/b][/size]
 [list=1]
-[*]需要 ZERO Sievert 1.4.13 及 2026 年 11 月 25 日的更新。关闭游戏。
+[*]需要 ZERO Sievert 1.4.13 及 2026 年 11 月 25 日的更新。关闭游戏。在 1.5 及更新版本上安装程序不会做任何更改并会提示： 请使用游戏的官方合作模式。
 [*]从最新的 [url=https://github.com/ImmortalSouull/zerosievert-coop/releases/latest]发布页[/url] 下载 [font=Courier New]ZS-Coop-v<版本>.zip[/font]，解压后运行 [font=Courier New]install.bat[/font]——它会自动找到游戏、 创建备份，并为你自己的游戏副本打补丁。
 [*]卸载：运行 [font=Courier New]uninstall.bat[/font]，或在 Steam 中“验证游戏文件的完整性”。
 [*]游戏中：主菜单的“合作”（或 F7）。所有人必须使用相同的模组版本。

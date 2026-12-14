@@ -21,7 +21,7 @@ Schwierigkeitseinstellungen.
 
 > **ZERO Sievert hat jetzt offiziellen Koop.** Seit dem Update 1.5 „Nuclear Winter“ hat das Spiel einen eigenen Online-Koop für bis zu 4 Spieler, entstanden aus vier Koop-Mods der Community, darunter diese. Die Entwickler haben die Modder eingeladen, und der Autor dieser Mod steht in den Credits des Spiels (Online Co-Op Support) und in der [1.5-Ankündigung auf Steam](https://store.steampowered.com/news/app/1782120). Danke, CABO Studio! Auf ZERO Sievert 1.5 und neuer spielt den offiziellen Koop; diese Mod ist für die Spielversion 1.4.13.
 
-**Aktuelle Version: v2.1.4** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
+**Aktuelle Version: v2.1.5** — Download unter [Releases](../../releases). Hinweise zu jeder Version (Neues,
 Fehlerbehebungen, bekannte Fehler) findest du in [docs/releases](docs/releases).
 
 ## Funktionen
@@ -60,7 +60,8 @@ Fehlerbehebungen, bekannte Fehler) findest du in [docs/releases](docs/releases).
 - Mod-Tasten (Sprachchat, Befehlsrad, Handel, Ausrüstung des Teamkameraden) frei belegbar, UDP-Port einstellbar; Beitreten per `IP:Port`.
 
 ## Installation
-1. Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel.
+1. Benötigt wird ZERO Sievert 1.4.13 mit dem Update vom 25. November 2026. Schließe das Spiel. Ab 1.5 ändert der
+   Installer nichts und sagt das auch: Spiel dort den offiziellen Koop-Modus.
 2. Lade `ZS-Coop-v<version>.zip` aus dem neuesten [Release](../../releases/latest), entpacke es und starte
    `install.bat` — es findet das Spiel selbst, legt ein Backup an und patcht deine eigene Kopie des Spiels.
 3. Deinstallieren: `uninstall.bat` oder Steam → „Dateien auf Fehler überprüfen“.

@@ -22,7 +22,7 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 
 > **ZERO Sievert ma teraz oficjalny co-op.** Od aktualizacji 1.5 „Nuclear Winter” gra ma własny co-op online do 4 graczy, zbudowany z czterech społecznościowych modów co-op, w tym z tego. Twórcy zaprosili modderów, a autor tego moda jest w napisach gry (Online Co-Op Support) i w [zapowiedzi 1.5 na Steamie](https://store.steampowered.com/news/app/1782120). Dziękujemy, CABO Studio! Na ZERO Sievert 1.5 i nowszym grajcie w oficjalny co-op; ten mod jest dla wersji gry 1.4.13.
 
-**Aktualna wersja: v2.1.4** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
+**Aktualna wersja: v2.1.5** — do pobrania w sekcji [Releases](../../releases). Opisy wszystkich wersji
 (nowości, poprawki, znane błędy) są w [docs/releases](docs/releases).
 
 ## Możliwości
@@ -65,7 +65,8 @@ przez Steam lub przez IP, wspólny świat, powalenie i podnoszenie towarzyszy, r
 - Klawisze moda (głos, koło komend, wymiana, wyposażenie towarzysza) można zmienić, port UDP też; dołączanie przez `IP:port`.
 
 ## Instalacja
-1. Wymagane ZERO Sievert 1.4.13 z aktualizacją z 25 listopada 2026. Zamknij grę.
+1. Wymagane ZERO Sievert 1.4.13 z aktualizacją z 25 listopada 2026. Zamknij grę. Na 1.5 i nowszych instalator
+   niczego nie zmienia i o tym informuje: tam graj w oficjalną kooperację.
 2. Pobierz `ZS-Coop-v<wersja>.zip` z najnowszego [wydania](../../releases/latest), rozpakuj i uruchom
    `install.bat` — sam znajdzie grę, zrobi kopię zapasową i nałoży łatkę na Twoją kopię gry.
 3. Odinstalowanie: `uninstall.bat` lub Steam → „Zweryfikuj spójność plików gry”.
