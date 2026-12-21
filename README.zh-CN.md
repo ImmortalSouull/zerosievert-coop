@@ -19,7 +19,7 @@
 
 > **ZERO Sievert 现已加入官方联机合作。** 自 1.5「Nuclear Winter」更新起，游戏自带最多 4 人的在线合作模式，它由四个社区联机模组融合而成，本模组便是其中之一。开发者邀请了各位模组作者，本模组作者已列入游戏制作人员名单（Online Co-Op Support）以及 [Steam 上的 1.5 更新公告](https://store.steampowered.com/news/app/1782120)。感谢 CABO Studio！ZERO Sievert 1.5 及更新版本请使用官方合作模式；本模组适用于游戏版本 1.4.13。
 
-**当前版本：v2.1.5** — 在 [Releases](../../releases) 下载。每个版本的说明（新内容、修复、已知问题）见
+**当前版本：v2.1.6** — 在 [Releases](../../releases) 下载。每个版本的说明（新内容、修复、已知问题）见
 [docs/releases](docs/releases)。
 
 ## 功能

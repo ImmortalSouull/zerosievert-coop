@@ -21,7 +21,7 @@ dificuldade ampliadas.
 
 > **ZERO Sievert agora tem co-op oficial.** Desde a atualização 1.5 "Nuclear Winter", o jogo tem seu próprio co-op online para até 4 jogadores, criado a partir de quatro mods co-op da comunidade, entre eles este. Os desenvolvedores convidaram os modders, e o autor deste mod está nos créditos do jogo (Online Co-Op Support) e no [anúncio da 1.5 na Steam](https://store.steampowered.com/news/app/1782120). Obrigado, CABO Studio! No ZERO Sievert 1.5 ou mais recente, jogue o co-op oficial; este mod é para a versão 1.4.13 do jogo.
 
-**Versão atual: v2.1.5** — baixe em [Releases](../../releases). As notas de cada versão (novidades, correções,
+**Versão atual: v2.1.6** — baixe em [Releases](../../releases). As notas de cada versão (novidades, correções,
 bugs conhecidos) estão em [docs/releases](docs/releases).
 
 ## Recursos
